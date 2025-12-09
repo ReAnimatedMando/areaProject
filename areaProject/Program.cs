@@ -24,25 +24,32 @@ class Program
         return triangleArea; // return variable result
     }
 
-    public static double RectangleArea(double length, double width)
+    public static double RectangleArea(double length, double width) // create method to find the area of a rectangle using parameters of length and width
     {
-        Console.WriteLine("Enter the length of the rectangle:");
-        string lengthValue = Console.ReadLine();
-        int recLength = int.Parse(lengthValue);
-        Console.WriteLine("Enter the width of the rectangle:");
-        string widthValue = Console.ReadLine();
-        int recWidth = int.Parse(widthValue);
-        double rectangleArea = recLength * recWidth;
-        return rectangleArea;
+        Console.WriteLine("Enter the length of the rectangle:"); // message to the user
+        string lengthValue = Console.ReadLine(); // enable user input for rectangle length
+        int recLength = int.Parse(lengthValue); // convert user string to int
+        Console.WriteLine("Enter the width of the rectangle:"); // message to the user
+        string widthValue = Console.ReadLine(); // enable user input for rectangle width
+        int recWidth = int.Parse(widthValue); // convert user string to int
+        double rectangleArea = recLength * recWidth; // store result of formula in a variable
+        return rectangleArea; // return the result
     }
-    
-    
+
+    public static double SquareArea(double side) // create a method to find the area of a square using a parameter of side
+    {
+        Console.WriteLine("Enter the length of the side of the square:"); // message to the user
+        string squareSide = Console.ReadLine(); // enable user input for square side 
+        int userInput = int.Parse(squareSide); // convert user string to int
+        double squareArea = userInput * userInput; // store logic in a variable
+        return squareArea; // return result
+    }
     
     static void Main(string[] args)
     {
         Console.WriteLine(CircleArea(0)); // call the method 
         Console.WriteLine(TriangleArea(10, 6)); // call the method
-        Console.WriteLine(RectangleArea(7, 5));
-        
+        Console.WriteLine(RectangleArea(7, 5)); // call the method
+        Console.WriteLine(SquareArea(0)); // call the method
     }
 }
